@@ -6,6 +6,8 @@ The goal is to make the software easier to find and document
 compatibility with BIOSTAR motherboards, especially models for
 which the original download links are difficult to locate.
 
+![BIOSTAR VIVID LED DJ](images/IMG_0487.png)
+
 ## Official download
 
 VIVID LED DJ 240604 – AM5 package:
