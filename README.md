@@ -14,6 +14,15 @@ https://download.biostar.com.tw/upload/Driver/S_Software_AM5/Vivid_LED_240604.zi
 
 Always prefer official BIOSTAR downloads.
 
+## Official video
+
+BIOSTAR's official video presenting VIVID LED DJ:
+
+[Watch on YouTube](https://youtu.be/SIv8dkLgb58)
+
+A screenshot from the video may be used as a visual reference,
+with attribution to BIOSTAR and a link to the original video.
+
 ## Potentially supported motherboards (Not tested)
 
 The following BIOSTAR motherboards officially advertise VIVID LED DJ
@@ -62,6 +71,7 @@ the Confirmed compatibility section for the test record.
 ## Confirmed compatibility
 
 | Motherboard | Software version | Status |
+|---|---|---|
 | BIOSTAR A620MP-E PRO | VIVID LED 240604 | Tested working |
 
 ## Installation
