@@ -42,7 +42,7 @@ such as RACING GT / GT EVO Utility.
 | Z690A VALKYRIE | Intel LGA1700 | VIVID LED DJ | Not tested |
 | Z690GTA | Intel LGA1700 | VIVID LED DJ | Not tested |
 | B760M-SILVER | Intel LGA1700 | VIVID LED DJ | Not tested |
-| A620MP-E PRO | AMD AM5 | VIVID LED DJ 240604 | Not tested* |
+| A620MP-E PRO | AMD AM5 | VIVID LED DJ 240604 | Working* |
 | B650MP-E PRO | AMD AM5 | VIVID LED DJ 240604 | Not tested |
 
 \* A620MP-E PRO has been tested by this project and works
