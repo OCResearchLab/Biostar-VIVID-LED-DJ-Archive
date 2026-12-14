@@ -1,4 +1,4 @@
-# BIOSTAR VIVID LED DJ – Community Archive
+# BIOSTAR VIVID LED DJ Download – RGB / ARGB Software Community Archive
 
 A community-maintained archive dedicated to BIOSTAR VIVID LED DJ.
 
@@ -8,6 +8,10 @@ which the original download links are difficult to locate.
 
 ![BIOSTAR VIVID LED DJ](images/IMG_0487.png)
 
+## Project website
+
+[English — BIOSTAR VIVID LED DJ download](https://ocresearchlab.github.io/Biostar-VIVID-LED-DJ-Archive/) · [Polski — pobieranie i sterowanie RGB](https://ocresearchlab.github.io/Biostar-VIVID-LED-DJ-Archive/pl/)
+
 ## Official download
 
 VIVID LED DJ 240604 – AM5 package:
@@ -15,6 +19,12 @@ VIVID LED DJ 240604 – AM5 package:
 https://download.biostar.com.tw/upload/Driver/S_Software_AM5/Vivid_LED_240604.zip
 
 Always prefer official BIOSTAR downloads.
+
+## Open-source alternative: OpenRGB BIOSTAR
+
+Looking for an alternative to VIVID LED DJ? Our separate [OpenRGB BIOSTAR controller](https://github.com/OCResearchLab/OpenRGB-BIOSTAR-Vivid-LED-V14) provides native RGB/ARGB control on the tested A620MP-E PRO. Additional AM5 models are experimental. Source code and local build instructions are available.
+
+[English project website](https://ocresearchlab.github.io/OpenRGB-BIOSTAR-Vivid-LED-V14/) · [Polska strona OpenRGB BIOSTAR](https://ocresearchlab.github.io/OpenRGB-BIOSTAR-Vivid-LED-V14/pl/)
 
 ## Official video
 
